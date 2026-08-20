@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Dracma.AppHost/Dracma.AppHost.csproj" />
+    <Project Path="src/Dracma.Audit/Dracma.Audit.csproj" />
+    <Project Path="src/Dracma.Contracts/Dracma.Contracts.csproj" />
+    <Project Path="src/Dracma.Gateway/Dracma.Gateway.csproj" />
+    <Project Path="src/Dracma.Market/Dracma.Market.csproj" />
+    <Project Path="src/Dracma.Orchestrator/Dracma.Orchestrator.csproj" />
+    <Project Path="src/Dracma.ServiceDefaults/Dracma.ServiceDefaults.csproj" />
+    <Project Path="src/Dracma.Shared/Dracma.Shared.csproj" />
+    <Project Path="src/Dracma.Wallet/Dracma.Wallet.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Dracma.Orchestrator.Tests/Dracma.Orchestrator.Tests.csproj" />
+    <Project Path="tests/Dracma.Shared.Tests/Dracma.Shared.Tests.csproj" />
+    <Project Path="tests/Dracma.Wallet.Tests/Dracma.Wallet.Tests.csproj" />
+  </Folder>
+</Solution>
