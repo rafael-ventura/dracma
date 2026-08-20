@@ -41,8 +41,6 @@ builder.Services.AddReverseProxy()
 
 var app = builder.Build();
 
-app.AddServiceDefaults();
-
 // Migrate + seed on startup in dev
 if (app.Environment.IsDevelopment())
 {

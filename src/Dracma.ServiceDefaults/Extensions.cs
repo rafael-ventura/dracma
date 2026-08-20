@@ -51,13 +51,15 @@ public static class ServiceDefaultsExtensions
 
     private static IHostApplicationBuilder AddOpenTelemetryExporters(this IHostApplicationBuilder builder)
     {
-        var useOtlpExporter = !string.IsNullOrWhiteSpace(
-            builder.Configuration["OTEL_EXPORTER_OTLP_ENDPOINT"]);
+        var otlpEndpoint = builder.Configuration["OTEL_EXPORTER_OTLP_ENDPOINT"];
+        if (string.IsNullOrWhiteSpace(otlpEndpoint)) return builder;
 
-        if (useOtlpExporter)
-        {
-            builder.Services.AddOpenTelemetry().UseOtlpExporter();
-        }
+        // Aspire injeta OTEL_EXPORTER_OTLP_ENDPOINT automaticamente; aqui só registramos
+        builder.Services.AddOpenTelemetry()
+            .WithTracing(t => t.AddOtlpExporter())
+            .WithMetrics(m => m.AddOtlpExporter());
+
+        builder.Logging.AddOpenTelemetry(l => l.AddOtlpExporter());
 
         return builder;
     }
