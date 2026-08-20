@@ -1,7 +1,7 @@
 # Dracma — Guia de Contexto para o Claude Code
 
-Projeto de portfólio: taverna de fantasia com economia de jogo (dracmas).
-Demonstra saga orquestrada, ledger double-entry, outbox transacional e auditoria com redação.
+Projeto de portfólio: casa de leilões com economia de lances (dracmas).
+Demonstra saga orquestrada, Auth & Capture pattern, ledger double-entry, outbox transacional e auditoria com redação.
 **Objetivo real:** sustentar 40 minutos de conversa técnica em entrevista.
 
 ---
@@ -33,7 +33,7 @@ Todos os serviços ↔ RabbitMQ (MassTransit 8)
 |---|---|---|---|
 | Gateway | authdb | Sessão, JWT, roteamento, SignalR | Regra de negócio |
 | Wallet | walletdb | Ledger, holds, saldo | Saber o que é um item |
-| Market | marketdb | Catálogo, estoque, reservas | Saber quanto o jogador tem |
+| Market | marketdb | Catálogo de leilões, reservas de itens | Saber quanto o jogador tem |
 | Orchestrator | orchestratordb | Saga state machine | Guardar dinheiro ou estoque |
 | Audit | auditdb | Trilha redigida de auditoria | Ser consultado por outros serviços |
 
@@ -89,11 +89,11 @@ Todos os serviços ↔ RabbitMQ (MassTransit 8)
 
 ## Contas de sistema (seed do Wallet)
 - `MINT` — de onde dracmas entram no mundo
-- `TAVERN_REVENUE` — para onde vai o dinheiro das compras
+- `HOUSE_REVENUE` — para onde vai a comissão da casa de leilões
 
 ## Jogadores seed (Gateway)
 - `rafa / senha123` — role: player, AccountId: `aaaa0000-...-0001`
-- `taverna / mestre123` — role: gamemaster, AccountId: `aaaa0000-...-0002`
+- `leiloeiro / mestre123` — role: gamemaster, AccountId: `aaaa0000-...-0002`
 
 ## Testes obrigatórios do Wallet (Dia 2)
 ```

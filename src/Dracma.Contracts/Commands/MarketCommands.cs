@@ -1,20 +1,20 @@
 namespace Dracma.Contracts.Commands;
 
-public record ReserveStock(
+public record ReserveAuction(
     Guid   CorrelationId,
-    Guid   OrderId,
-    Guid   ItemId,
+    Guid   BidId,
+    Guid   AuctionId,
     int    Quantity,
     string? ChaosDirective = null);
 
-public record ConfirmDelivery(
+public record ConfirmTransfer(
     Guid CorrelationId,
-    Guid OrderId,
+    Guid BidId,
     Guid ReservationId,
     string? ChaosDirective = null);
 
-public record ReleaseStock(
+public record ReleaseAuction(
     Guid   CorrelationId,
-    Guid   OrderId,
+    Guid   BidId,
     Guid   ReservationId,
     string Reason);

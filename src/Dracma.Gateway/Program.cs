@@ -118,8 +118,8 @@ static async Task SeedAsync(GatewayDbContext db)
     var gm = new Player
     {
         Id          = Guid.Parse("11111111-0000-0000-0000-000000000002"),
-        Username    = "taverna",
-        DisplayName = "O Taverneiro",
+        Username    = "leiloeiro",
+        DisplayName = "O Leiloeiro",
         Role        = "gamemaster",
         AccountId   = Guid.Parse("aaaa0000-0000-0000-0000-000000000002"),
     };

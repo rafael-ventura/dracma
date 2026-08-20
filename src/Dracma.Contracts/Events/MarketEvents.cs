@@ -1,7 +1,7 @@
 namespace Dracma.Contracts.Events;
 
-public record StockReserved(Guid CorrelationId, Guid OrderId, Guid ReservationId);
-public record StockUnavailable(Guid CorrelationId, Guid OrderId, string Reason, int Remaining);
-public record ItemDelivered(Guid CorrelationId, Guid OrderId, Guid ReservationId);
-public record DeliveryFailed(Guid CorrelationId, Guid OrderId, string Reason);
-public record StockReleased(Guid CorrelationId, Guid OrderId, Guid ReservationId);
+public record AuctionReserved(Guid CorrelationId, Guid BidId, Guid ReservationId);
+public record AuctionUnavailable(Guid CorrelationId, Guid BidId, string Reason, int Remaining);
+public record ItemTransferred(Guid CorrelationId, Guid BidId, Guid ReservationId);
+public record TransferFailed(Guid CorrelationId, Guid BidId, string Reason);
+public record AuctionReleased(Guid CorrelationId, Guid BidId, Guid ReservationId);

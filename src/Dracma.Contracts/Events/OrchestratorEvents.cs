@@ -1,18 +1,18 @@
 namespace Dracma.Contracts.Events;
 
-public record OrderSubmitted(
+public record BidPlaced(
     Guid   CorrelationId,
-    Guid   OrderId,
+    Guid   BidId,
     Guid   PlayerId,
     Guid   AccountId,
-    Guid   ItemId,
+    Guid   AuctionId,
     string ItemName,
     int    Amount,
     string? ChaosDirective = null);
 
-public record OrderStateChanged(
+public record BidStateChanged(
     Guid            CorrelationId,
-    Guid            OrderId,
+    Guid            BidId,
     Guid            PlayerId,
     string          PreviousState,
     string          CurrentState,
