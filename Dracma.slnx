@@ -11,6 +11,7 @@
     <Project Path="src/Dracma.Wallet/Dracma.Wallet.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Dracma.Market.Tests/Dracma.Market.Tests.csproj" />
     <Project Path="tests/Dracma.Orchestrator.Tests/Dracma.Orchestrator.Tests.csproj" />
     <Project Path="tests/Dracma.Shared.Tests/Dracma.Shared.Tests.csproj" />
     <Project Path="tests/Dracma.Wallet.Tests/Dracma.Wallet.Tests.csproj" />
