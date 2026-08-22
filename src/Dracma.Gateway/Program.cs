@@ -111,7 +111,7 @@ static async Task SeedAsync(GatewayDbContext db)
         Username    = "rafa",
         DisplayName = "Rafa o Bravo",
         Role        = "player",
-        AccountId   = Guid.Parse("aaaa0000-0000-0000-0000-000000000001"),
+        AccountId   = WellKnownAccounts.Rafa,
     };
     rafa.PasswordHash = hasher.HashPassword(rafa, "senha123");
 
@@ -121,7 +121,7 @@ static async Task SeedAsync(GatewayDbContext db)
         Username    = "leiloeiro",
         DisplayName = "O Leiloeiro",
         Role        = "gamemaster",
-        AccountId   = Guid.Parse("aaaa0000-0000-0000-0000-000000000002"),
+        AccountId   = WellKnownAccounts.Leiloeiro,
     };
     gm.PasswordHash = hasher.HashPassword(gm, "mestre123");
 

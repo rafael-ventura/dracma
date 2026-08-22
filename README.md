@@ -1,6 +1,6 @@
 # Dracma
 
-Uma taverna de fantasia onde cada compra é uma transação distribuída — saga com compensação, ledger de partidas dobradas e auditoria com redação.
+Uma casa de leilões de fantasia onde cada lance é uma transação distribuída — saga com compensação, ledger de partidas dobradas e auditoria com redação.
 
 > Portfolio project demonstrating: orchestrated saga, transactional outbox, idempotency, double-entry accounting, and privacy-by-design audit trail.
 
