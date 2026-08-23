@@ -1,19 +1,21 @@
 # Dracma
 
-Uma casa de leilões de fantasia onde cada lance é uma transação distribuída — saga com compensação, ledger de partidas dobradas e auditoria com redação.
+A fantasy auction house where every bid is a distributed transaction — orchestrated saga with
+compensation, double-entry ledger, and audit trail with redaction.
 
-> Portfolio project demonstrating: orchestrated saga, transactional outbox, idempotency, double-entry accounting, and privacy-by-design audit trail.
+> Portfolio project demonstrating: orchestrated saga, transactional outbox, idempotency,
+> double-entry accounting, and privacy-by-design audit trail.
 
-## Como rodar
+## How to run
 
 ```bash
-# Pré-requisito: Docker Desktop rodando
+# Prerequisite: Docker Desktop running
 dotnet run --project src/Dracma.AppHost
 ```
 
-O dashboard Aspire abre em `https://localhost:17090`.
+The Aspire dashboard opens at `https://localhost:17090`.
 
-## Arquitetura
+## Architecture
 
 ```
 React 19 → Gateway (YARP + JWT + SignalR)
@@ -23,22 +25,22 @@ React 19 → Gateway (YARP + JWT + SignalR)
                 RabbitMQ (MassTransit 8)
 ```
 
-Cinco serviços, quatro bancos lógicos no mesmo SQL Server, zero JOINs cross-service.
+Five services, four logical databases on the same SQL Server instance, zero cross-service JOINs.
 
-## Decisões e trade-offs
+## Decisions and trade-offs
 
-Ver [`docs/decisions.md`](docs/decisions.md).
+See [`docs/decisions.md`](docs/decisions.md).
 
-## O que não está aqui (e por quê)
+## What's not here (and why)
 
-| Ausente | O que eu faria |
+| Missing | What I'd do |
 |---|---|
-| Refresh token | Rotativo com detecção de reuso, cookie HttpOnly |
-| Rate limiting | `AddRateLimiter` por jogador |
-| Scheduler durável | RabbitMQ delayed exchange ou Quartz |
-| Retenção de auditoria | Particionamento por data + política de expurgo |
+| Refresh token | Rotating, with reuse detection, HttpOnly cookie |
+| Rate limiting | `AddRateLimiter` per player |
+| Durable scheduler | RabbitMQ delayed exchange or Quartz |
+| Audit retention | Date-based partitioning + purge policy |
 
-## Testes
+## Tests
 
 ```bash
 dotnet test
