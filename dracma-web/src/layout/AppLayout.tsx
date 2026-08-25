@@ -1,5 +1,6 @@
 import { NavLink, Outlet } from 'react-router-dom'
 import { useAuth } from '../auth/useAuth'
+import { BalanceBadge } from '../features/wallet/BalanceBadge'
 
 export function AppLayout() {
   const { player, logout } = useAuth()
@@ -31,6 +32,7 @@ export function AppLayout() {
           </nav>
 
           <div className="flex items-center gap-3">
+            <BalanceBadge />
             <span className="text-sm text-neutral-600">{player?.displayName}</span>
             <button
               type="button"
