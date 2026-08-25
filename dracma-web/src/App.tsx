@@ -1,6 +1,8 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
 import { LoginPage } from './auth/LoginPage'
 import { ProtectedRoute } from './auth/ProtectedRoute'
+import { AuctionDetailPage } from './features/market/AuctionDetailPage'
+import { AuctionListPage } from './features/market/AuctionListPage'
 import { AppLayout } from './layout/AppLayout'
 
 function App() {
@@ -17,7 +19,8 @@ function App() {
         }
       >
         <Route index element={<Navigate to="leiloes" replace />} />
-        <Route path="leiloes" element={<p className="text-neutral-500">Carregando catálogo...</p>} />
+        <Route path="leiloes" element={<AuctionListPage />} />
+        <Route path="leiloes/:auctionId" element={<AuctionDetailPage />} />
       </Route>
 
       <Route path="*" element={<Navigate to="/" replace />} />
