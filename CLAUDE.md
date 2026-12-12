@@ -39,6 +39,10 @@ Todos os serviços ↔ RabbitMQ (MassTransit 8)
 
 ## Estado atual do projeto
 
+> ⚠️ **Comece por [`docs/PROXIMOS-PASSOS.md`](docs/PROXIMOS-PASSOS.md)**: estado real verificado em
+> 2026-12-10 (Dias 1–3 feitos; próximo é o Dia 4), setup do ambiente e roadmap restante.
+> A lista abaixo é o histórico original do Dia 1/2.
+
 ### ✅ Feito (Dia 1)
 - Solution `Dracma.slnx` com 12 projetos
 - AppHost configurado (SQL Server + RabbitMQ + 5 serviços + frontend)
